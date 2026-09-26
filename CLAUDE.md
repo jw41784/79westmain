@@ -19,9 +19,13 @@ been replaced by the full multi-page site below.
 ## Pages
 - **index.html** — Marketing landing page (brand hero, copy, links into the guides).
 - **house-guide.html** — Core in-stay guest guidebook: WiFi, door lock (Schlage Encode),
-  TV / Apple TV, appliances, emergency contacts, check-out. Includes host bio.
+  arrival/parking/drive times, TV / Apple TV, appliances, climate (mini-splits for
+  cooling, radiators + hallway thermostat for heat), emergency contacts, check-out.
+  Includes host bio. This page is the source of truth for house facts; the Airbnb
+  listing text lags behind it (it still mentions window AC units).
 - **regional-guide.html** — Finger Lakes area guide: wine trails, breweries, farmers
-  markets, waterfalls, Watkins Glen and Ithaca attractions. Largest page.
+  markets, dining (village + Ithaca), waterfalls, Watkins Glen and Ithaca attractions.
+  Largest page.
 - **book.html** — Standalone booking page, SEO-tuned for Google Business (LodgingBusiness
   structured data). Intentionally isolated — no links to the guidebook pages.
 - **google-banner.html** — Utility page that generates a Google Maps banner image
