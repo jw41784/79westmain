@@ -40,8 +40,11 @@ self.addEventListener('fetch', event => {
         event.respondWith(
             fetch(req)
                 .then(res => {
-                    const copy = res.clone();
-                    caches.open(CACHE).then(cache => cache.put(req, copy));
+                    // Only keep real pages; never cache a 404 or error page as a guide
+                    if (res.ok) {
+                        const copy = res.clone();
+                        caches.open(CACHE).then(cache => cache.put(req, copy));
+                    }
                     return res;
                 })
                 .catch(() =>

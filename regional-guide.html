@@ -449,6 +449,42 @@
             pointer-events: auto;
         }
 
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            top: 0;
+            background: #526452;
+            color: #FFFFFF;
+            padding: 0.6rem 1rem;
+            z-index: 200;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            left: 0.5rem;
+            top: 0.5rem;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+                animation: none !important;
+            }
+
+            .quick-hit-card:hover,
+            .place-item:hover,
+            .nav-button:hover,
+            .title-link:hover {
+                transform: none;
+            }
+        }
+
         @media (max-width: 768px) {
             section[id] {
                 scroll-margin-top: 150px;
@@ -488,7 +524,8 @@
     </style>
 </head>
 <body>
-    <div class="header">
+    <a href="#welcome" class="skip-link">Skip to content</a>
+    <header class="header">
         <a href="/" class="title-link">
             <h1>
                 <span class="number">79TH</span>
@@ -497,9 +534,9 @@
             </h1>
         </a>
         <div class="tagline">Finger Lakes Regional Guide</div>
-    </div>
+    </header>
 
-    <nav class="nav-bar">
+    <nav class="nav-bar" aria-label="Guide sections">
         <div class="nav-links">
             <a href="#welcome">Welcome</a>
             <a href="#quick-hits">Quick Hits</a>
@@ -513,7 +550,7 @@
         </div>
     </nav>
 
-    <div class="container">
+    <main class="container">
         <section class="hero-section" id="welcome">
             <h2>Trumansburg & Finger Lakes</h2>
             <div class="subtitle">Things To Do</div>
@@ -609,12 +646,12 @@
             <p style="color: #666055; margin-bottom: 1.5rem;"><strong>Drive Time:</strong> 15-20 minutes north on NY-414</p>
             <div class="place-grid">
                 <div class="place-item">
-                    <strong>Stonecat Cafe</strong> — Farm-to-table cuisine with panoramic Seneca Lake views. Outdoor seating available seasonally.
+                    <strong>Stonecat Cafe</strong> — Farm-to-table cuisine with panoramic Seneca Lake views. Open seasonally (closed in winter), so check hours before you go.
                     <a class="map-link" href="https://maps.google.com/?q=5315+NY-414%2C+Hector" target="_blank" rel="noopener">📍 5315 NY-414, Hector</a>
                 </div>
                 <div class="place-item">
-                    <strong>The Elf in the Oak</strong> — Cozy lakeside spot known for fresh, local ingredients and creative seasonal menu.
-                    <a class="map-link" href="https://maps.google.com/?q=The+Elf+in+the+Oak%2C+NY" target="_blank" rel="noopener">📍 Along NY-414 (check current location)</a>
+                    <strong>The Elf in the Oak</strong> — Cozy lunch spot in Burdett known for fresh, local ingredients and a creative seasonal menu. A good option if you'd rather eat before heading north.
+                    <a class="map-link" href="https://maps.google.com/?q=4221+NY-414%2C+Burdett%2C+NY+14818" target="_blank" rel="noopener">📍 4221 NY-414, Burdett</a>
                 </div>
             </div>
 
@@ -647,7 +684,7 @@
             <div class="place-grid">
                 <div class="place-item">
                     <strong>Dinner in Geneva</strong>
-                    <p><strong>The Rusty Pig</strong> — Upscale gastropub with craft cocktails and locally-sourced menu.</p>
+                    <p><strong>The Rusty Pig</strong> — Popular smokehouse and comfort-food spot (now at 60 Seneca St) with a lively bar.</p>
                     <p><strong>Alternative Options:</strong> Ports Cafe (waterfront), Beef & Brew (steakhouse), or Abigail's Restaurant (fine dining).</p>
                     <a class="map-link" href="https://maps.google.com/?q=Downtown+Geneva%2C+NY" target="_blank" rel="noopener">📍 Various locations in downtown Geneva • 45 min drive back to Trumansburg</a>
                 </div>
@@ -657,8 +694,8 @@
             <p style="color: #666055; margin-bottom: 1.5rem;"><strong>Instead of Geneva:</strong> Head west to Cayuga Lake for a shorter drive home</p>
             <div class="place-grid">
                 <div class="place-item">
-                    <strong>Bet the Farm Winery</strong> — Your final stop! Right in Trumansburg, perfect for ending the day close to home with local wines and a relaxed atmosphere.
-                    <a class="map-link" href="https://maps.google.com/?q=5055+NY-96%2C+Trumansburg" target="_blank" rel="noopener">📍 5055 NY-96, Trumansburg • 5 min from downtown</a>
+                    <strong>Bet the Farm Winery</strong> — Your final stop! Just outside Trumansburg, perfect for ending the day close to home with local wines and a relaxed atmosphere.
+                    <a class="map-link" href="https://maps.google.com/?q=4204+Krums+Corners+Rd%2C+Trumansburg%2C+NY+14886" target="_blank" rel="noopener">📍 4204 Krums Corners Rd, Trumansburg • 10 min from the barn</a>
                 </div>
             </div>
 
@@ -677,12 +714,15 @@
             <div class="place-grid">
                 <div class="place-item">
                     <strong>Sheldrake Point Winery</strong> — Estate wines with breezy lakeside lawn and food service.
+                    <a class="map-link" href="https://maps.google.com/?q=Sheldrake+Point+Winery%2C+Ovid%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Ovid, west shore of Cayuga Lake</a>
                 </div>
                 <div class="place-item">
                     <strong>Hosmer Winery</strong> — Dry Rieslings and reds in a relaxed, family-friendly setting.
+                    <a class="map-link" href="https://maps.google.com/?q=Hosmer+Winery%2C+Ovid%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • NY-89, Ovid</a>
                 </div>
                 <div class="place-item">
                     <strong>Thirsty Owl Wine Company</strong> — Deck with lake views and on-site bistro for casual dining.
+                    <a class="map-link" href="https://maps.google.com/?q=Thirsty+Owl+Wine+Company%2C+Ovid%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Ovid, west shore of Cayuga Lake</a>
                 </div>
             </div>
         </section>
@@ -692,22 +732,28 @@
             <span class="distance-badge">5–35 min</span>
             <div class="place-grid">
                 <div class="place-item">
-                    <strong><a href="https://garrettsbrewing.com/">Garrett's Brewing Company</a></strong> — Neighborhood taproom, rotating styles, and events.
+                    <strong><a href="https://garrettsbrewing.com/">Garrett's Brewing Company</a></strong> — Neighborhood taproom, rotating styles, and events. A short walk from the barn.
+                    <a class="map-link" href="https://maps.google.com/?q=Garrett%27s+Brewing+Company%2C+Trumansburg%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Main St, Trumansburg</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://ithacabeer.com/">Ithaca Beer Co.</a></strong> — Large beer garden, pub menu, year-round favorites plus seasonal releases.
+                    <a class="map-link" href="https://maps.google.com/?q=Ithaca+Beer+Co%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Ithaca</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://liquidstatebrewing.com/">Liquid State Brewing Company</a></strong> — Industrial-chic brewery with food trucks and wide tap list.
+                    <a class="map-link" href="https://maps.google.com/?q=Liquid+State+Brewing+Company%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • West End, Ithaca</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://twogoatsbrewing.com/">Two Goats Brewing</a></strong> — Legendary lake view, live music, and Beef on Weck.
+                    <a class="map-link" href="https://maps.google.com/?q=Two+Goats+Brewing%2C+Hector%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • NY-414, Hector</a>
                 </div>
                 <div class="place-item">
-                    <strong><a href="https://luckyharebrewing.com/">Lucky Hare Brewing</a></strong> — Lakeside lawn in Hector plus Ithaca taproom; hop-forward beers.
+                    <strong><a href="https://luckyharebrewing.com/">Lucky Hare Brewing</a></strong> — Lakeside lawn and taproom in Hector; hop-forward beers.
+                    <a class="map-link" href="https://maps.google.com/?q=Lucky+Hare+Brewing+Company%2C+Hector%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Hector</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://personalbestbrewing.com/">Personal Best Brewing</a></strong> — Downtown Ithaca brewery with innovative craft beers and rotating food offerings.
+                    <a class="map-link" href="https://maps.google.com/?q=Personal+Best+Brewing%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Downtown Ithaca</a>
                 </div>
             </div>
         </section>
@@ -718,9 +764,11 @@
             <div class="place-grid">
                 <div class="place-item">
                     <strong><a href="https://www.tburgfarmersmarket.com/">Trumansburg Farmers' Market</a></strong> — Wednesdays, 4–7 pm (May–Oct); produce, crafts, prepared foods, live music.
+                    <a class="map-link" href="https://maps.google.com/?q=Trumansburg+Farmers+Market%2C+Trumansburg%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Main St, a 5-minute walk</a>
                 </div>
                 <div class="place-item">
-                    <strong><a href="https://ithacamarket.com/">Ithaca Farmers Market</a></strong> — 100+ vendors at Steamboat Landing; produce, prepared food, flowers, and crafts.
+                    <strong><a href="https://ithacamarket.com/">Ithaca Farmers Market</a></strong> — 100+ vendors at Steamboat Landing on Saturdays and Sundays (seasonal); produce, prepared food, flowers, and crafts.
+                    <a class="map-link" href="https://maps.google.com/?q=545+3rd+St%2C+Ithaca%2C+NY+14850" target="_blank" rel="noopener">📍 545 3rd St, Ithaca (Steamboat Landing)</a>
                 </div>
             </div>
         </section>
@@ -731,27 +779,35 @@
             <div class="place-grid">
                 <div class="place-item">
                     <strong><a href="https://www.downtownithaca.com/">Downtown Ithaca Commons</a></strong> — Pedestrian mall of shops, cafés, and festivals.
+                    <a class="map-link" href="https://maps.google.com/?q=Ithaca+Commons%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Downtown Ithaca</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://hangartheatre.org/">Hangar Theatre</a></strong> — Summer theatre, concerts, and seasonal programming.
+                    <a class="map-link" href="https://maps.google.com/?q=Hangar+Theatre%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Cass Park, Ithaca</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://museum.cornell.edu/">Herbert F. Johnson Museum of Art</a></strong> — I. M. Pei design, free admission, panoramic views.
+                    <a class="map-link" href="https://maps.google.com/?q=Herbert+F.+Johnson+Museum+of+Art%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Cornell campus</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://cornellbotanicgardens.org/">Cornell Botanic Gardens</a></strong> — Gardens, arboretum, and natural areas.
+                    <a class="map-link" href="https://maps.google.com/?q=Cornell+Botanic+Gardens%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Cornell campus</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://www.museumoftheearth.org/">Museum of the Earth</a></strong> — Fossils, dinosaurs, Ice Age geology.
+                    <a class="map-link" href="https://maps.google.com/?q=Museum+of+the+Earth%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Trumansburg Rd, Ithaca</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://www.sciencenter.org/">Sciencenter</a></strong> — Hands-on science museum for all ages.
+                    <a class="map-link" href="https://maps.google.com/?q=Sciencenter%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Ithaca</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://sciencenter.org/experiences/sagan/">Sagan Planet Walk</a></strong> — 3/4-mile solar system model from the Commons to the Sciencenter.
+                    <a class="map-link" href="https://maps.google.com/?q=Sagan+Planet+Walk%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Starts at the Commons</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://ithacachildrensgarden.org/">Ithaca Children's Garden</a></strong> — Playful outdoor space with whimsical features.
+                    <a class="map-link" href="https://maps.google.com/?q=Ithaca+Children%27s+Garden%2C+Ithaca%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Cass Park, Ithaca</a>
                 </div>
             </div>
         </section>
@@ -776,7 +832,7 @@
                 <ul>
                     <li><strong>Morning:</strong> Taughannock Falls State Park Gorge Trail</li>
                     <li><strong>Afternoon:</strong> Cayuga Lake Wine Trail — Sheldrake Point, Hosmer, Lucas Vineyards</li>
-                    <li><strong>Evening:</strong> Dinner at Hazelnut Kitchen</li>
+                    <li><strong>Evening:</strong> Sunset glass at Bet the Farm Winery, then dinner in the village at Atlas Bowl or Garrett's Brewing</li>
                 </ul>
                 <h4>Day 2 — Ithaca Highlights</h4>
                 <ul>
@@ -836,9 +892,11 @@
                 </div>
                 <div class="place-item">
                     <strong><a href="https://home.cmog.org/">Corning Museum of Glass</a></strong> — Live glassblowing, galleries, and hands-on experiences.
+                    <a class="map-link" href="https://maps.google.com/?q=Corning+Museum+of+Glass%2C+Corning%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Corning • about 1 hr drive</a>
                 </div>
                 <div class="place-item">
                     <strong><a href="https://www.fws.gov/refuge/montezuma/">Montezuma National Wildlife Refuge</a></strong> — Birding, auto tour, seasonal migrations.
+                    <a class="map-link" href="https://maps.google.com/?q=Montezuma+National+Wildlife+Refuge%2C+Seneca+Falls%2C+NY" target="_blank" rel="noopener">📍 Open in Maps • Seneca Falls • about 1 hr drive</a>
                 </div>
             </div>
         </section>
@@ -855,11 +913,11 @@
             </div>
         </section>
 
-        <div class="navigation-buttons">
+        <footer class="navigation-buttons">
             <a href="/" class="nav-button">Back to Homepage</a>
             <a href="/house-guide" class="nav-button">House Guide</a>
-        </div>
-    </div>
+        </footer>
+    </main>
 
     <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&#8593;</button>
 

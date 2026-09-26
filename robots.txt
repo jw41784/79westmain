@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /google-banner
 Disallow: /google-banner.html
 
 Sitemap: https://79westmain.com/sitemap.xml

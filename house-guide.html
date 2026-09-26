@@ -11,6 +11,8 @@
     <meta property="og:url" content="https://79westmain.com/house-guide">
     <meta property="og:type" content="website">
     <link rel="canonical" href="https://79westmain.com/house-guide">
+    <!-- In-stay guide: reachable by QR code and the Airbnb link, intentionally kept out of search results -->
+    <meta name="robots" content="noindex, follow">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
@@ -301,6 +303,52 @@
         .emergency-box a {
             color: #FFFFFF;
             font-weight: 500;
+        }
+
+        .emergency-box .medical {
+            margin-top: 1.2rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.35);
+            font-size: 1rem;
+        }
+
+        .emergency-box .medical p {
+            font-size: 1rem;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            top: 0;
+            background: #526452;
+            color: #FFFFFF;
+            padding: 0.6rem 1rem;
+            z-index: 200;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            left: 0.5rem;
+            top: 0.5rem;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+                animation: none !important;
+            }
+
+            .hero-image-container:hover .hero-image,
+            .back-home a:hover,
+            .title-link:hover {
+                transform: none;
+            }
         }
 
         .section a {
@@ -650,7 +698,8 @@
     </style>
 </head>
 <body>
-    <div class="header">
+    <a href="#welcome" class="skip-link">Skip to content</a>
+    <header class="header">
         <a href="/" class="title-link">
             <h1>
                 <span class="number">79TH</span>
@@ -659,9 +708,9 @@
             </h1>
         </a>
         <div class="tagline">Guest Guidebook</div>
-    </div>
+    </header>
 
-    <nav class="nav-bar">
+    <nav class="nav-bar" aria-label="Guide sections">
         <div class="nav-links">
             <a href="#welcome">Welcome</a>
             <a href="#wifi">WiFi</a>
@@ -675,7 +724,7 @@
         </div>
     </nav>
 
-    <div class="container">
+    <main class="container">
         <section class="welcome-section" id="welcome">
             <h2>Welcome to Your Getaway</h2>
             <div class="hero-image-container">
@@ -699,6 +748,11 @@
             <p><strong>Emergency Services:</strong> 911</p>
             <p><strong>Jason:</strong> <a href="tel:8143603607">(814) 360-3607</a></p>
             <p><strong>Kristen:</strong> <a href="tel:4124015664">(412) 401-5664</a></p>
+            <div class="medical">
+                <p><strong>Nearest Hospital (24-hour ER):</strong> Cayuga Medical Center, about 20 minutes away</p>
+                <p><a href="https://maps.google.com/?q=101+Dates+Dr%2C+Ithaca%2C+NY+14850" target="_blank" rel="noopener">101 Dates Drive, Ithaca, NY 14850</a> • <a href="tel:6072744411">(607) 274-4411</a></p>
+                <p><strong>Poison Control:</strong> <a href="tel:18002221222">1-800-222-1222</a></p>
+            </div>
         </div>
 
         <section class="section" id="wifi">
@@ -779,8 +833,8 @@
             <p>Our local gem! Small but mighty with amazing food stands, fresh produce, local meats, artisan ciders, and Finger Lakes wines. Perfect for a midweek stroll and dinner ingredients.</p>
             
             <h3>Ithaca Farmers Market</h3>
-            <p><strong>When:</strong> Weekends (check current schedule at ithacamarket.com as times vary by season)</p>
-            <p><strong>Where:</strong> Steamboat Landing, 20-minute drive</p>
+            <p><strong>When:</strong> Saturdays and Sundays (check the current schedule at <a href="https://ithacamarket.com/" target="_blank" rel="noopener">ithacamarket.com</a> as times vary by season)</p>
+            <p><strong>Where:</strong> <a href="https://maps.google.com/?q=545+3rd+St%2C+Ithaca%2C+NY+14850" target="_blank" rel="noopener">Steamboat Landing, 545 3rd St, Ithaca</a> — 20-minute drive</p>
             <p>One of the best farmers markets in New York State! Over 100 vendors offering everything from farm-fresh produce and meats to prepared foods, wine, cider, crafts, and live music. The weekend market is an experience in itself - grab breakfast from a food vendor and enjoy it by the lake.</p>
             
             <div class="highlight-box">
@@ -889,11 +943,11 @@
             </div>
         </section>
 
-        <div class="back-home" style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+        <footer class="back-home" style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
             <a href="/">Back to Homepage</a>
             <a href="/regional-guide">Regional Guide</a>
-        </div>
-    </div>
+        </footer>
+    </main>
 
     <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&#8593;</button>
 

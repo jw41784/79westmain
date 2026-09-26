@@ -60,7 +60,6 @@
             max-width: 650px;
             padding: 3rem 2.5rem;
             background: #E6DCC8;
-            backdrop-filter: blur(15px);
             border: 1px solid rgba(155, 174, 155, 0.3);
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
             position: relative;
@@ -287,6 +286,21 @@
             50% { transform: rotate(223deg) translateX(-2px) translateY(1px); opacity: 0.08; }
         }
 
+        @media (prefers-reduced-motion: reduce) {
+            .logo-image,
+            .flourish {
+                animation: none;
+            }
+
+            .book-button {
+                transition: none;
+            }
+
+            .book-button:hover {
+                transform: none;
+            }
+        }
+
         @media (max-width: 768px) {
             .container {
                 margin: 1rem;
@@ -400,10 +414,6 @@
       "numberOfRooms": 2,
       "petsAllowed": "Pets allowed with prior approval",
       "priceRange": "$$$",
-      "starRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
       "hasMap": "https://maps.google.com/?q=79+West+Main+St+Trumansburg+NY+14886",
       "sameAs": [
         "https://airbnb.com/h/79westmain"
@@ -412,7 +422,7 @@
     </script>
 </head>
 <body>
-    <div class="container">
+    <main class="container">
         <div class="flourish flourish-1"></div>
         <div class="flourish flourish-2"></div>
         
@@ -440,6 +450,6 @@
         </div>
         
         <a href="https://airbnb.com/h/79westmain" class="book-button" style="text-decoration: none;">Book Your Stay</a>
-    </div>
+    </main>
 </body>
 </html>

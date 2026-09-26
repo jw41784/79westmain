@@ -24,9 +24,18 @@ been replaced by the full multi-page site below.
   markets, waterfalls, Watkins Glen and Ithaca attractions. Largest page.
 - **book.html** — Standalone booking page, SEO-tuned for Google Business (LodgingBusiness
   structured data). Intentionally isolated — no links to the guidebook pages.
-- **google-banner.html** — Utility page that generates a Google Maps banner image.
+- **google-banner.html** — Utility page that generates a Google Maps banner image
+  (noindex; blocked in robots.txt).
+- **404.html** — Branded not-found page, served by Cloudflare via
+  `not_found_handling = "404-page"` in wrangler.toml (catches mistyped QR URLs).
 
 Cross-linking: index ↔ house-guide ↔ regional-guide. book.html stands alone by design.
+
+**Indexing policy:** index, book, and regional-guide are indexed and in the sitemap.
+house-guide carries `noindex, follow` and is *not* in the sitemap — it contains the
+guest WiFi password and lock instructions, and guests reach it by QR code or the Airbnb
+link, not search. Do not add a robots.txt Disallow for it (that would hide the noindex
+tag from crawlers).
 
 ## Key Features
 - **Typography**: Custom Charlton font (served as WOFF2, `font-display: swap`) with wide
@@ -44,11 +53,20 @@ Cross-linking: index ↔ house-guide ↔ regional-guide. book.html stands alone 
   returning visitors will keep the old file. HTML is network-first, so text edits
   need no bump.
 - **Guest conveniences**: inline WiFi QR code + copy-password button (house-guide),
-  Google Maps links on every address (regional-guide), sms:/tel: host links,
-  print stylesheet on the house guide.
+  Google Maps links on every place entry (regional-guide), sms:/tel: host links,
+  nearest hospital + poison control in the emergency box, print stylesheet on the
+  house guide.
+- **Accessibility**: landmark elements (header/nav/main/footer), skip links on the
+  guides, and `prefers-reduced-motion` rules on every page (the landing page has
+  infinite decorative animations that must stop for motion-sensitive users).
 - **Auto-deploy**: GitHub push → Cloudflare Workers. `.assetsignore` keeps *.md, *.toml,
   and source assets (Charlton.otf, BARN transparent.png) off the public site; `_headers`
-  sets long-lived cache for images/fonts.
+  sets long-lived cache for images/fonts plus baseline security headers
+  (nosniff, frame-options, referrer-policy, permissions-policy). No CSP — pages rely
+  on inline styles/scripts.
+- **Content freshness**: the regional guide names real businesses. Verify before
+  recommending — Hazelnut Kitchen (Trumansburg) closed Oct 2025 and Lucky Hare's
+  Ithaca taproom closed in 2023; both were removed in Sept 2026.
 
 ## Tech Stack
 - **Frontend**: Vanilla HTML/CSS, no build step, no framework.
@@ -64,6 +82,7 @@ Cross-linking: index ↔ house-guide ↔ regional-guide. book.html stands alone 
 ├── regional-guide.html     # Finger Lakes regional guide (maps links)
 ├── book.html               # Standalone booking / SEO page
 ├── google-banner.html      # Google Maps banner image generator
+├── 404.html                # Branded not-found page (Cloudflare 404-page handling)
 ├── sw.js                   # Service worker (offline caching of the guides)
 ├── manifest.webmanifest    # PWA manifest (installable guest guide)
 ├── robots.txt / sitemap.xml# Crawl directives + canonical URL list

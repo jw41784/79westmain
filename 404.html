@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - 79 West Main</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#9BAE9B">
+    <link rel="preload" href="/Charlton.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'Charlton';
+            src: url('/Charlton.woff2') format('woff2');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            background: #9BAE9B;
+            color: #666055;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .container {
+            max-width: 560px;
+            padding: 3rem 2.5rem;
+            background: #E6DCC8;
+            border: 1px solid rgba(155, 174, 155, 0.3);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            position: relative;
+            clip-path: polygon(25px 0, 100% 0, 100% calc(100% - 25px), calc(100% - 25px) 100%, 0 100%, 0 25px);
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #9BAE9B 0%, #8E4B35 50%, #9BAE9B 100%);
+        }
+
+        .barn-icon {
+            width: 110px;
+            margin: 0 auto 1.5rem;
+            opacity: 0.85;
+        }
+
+        .barn-icon img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1 {
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            gap: 0.3rem;
+            font-size: 2.2rem;
+            font-weight: normal;
+            color: #4A4A48;
+            margin-bottom: 1rem;
+        }
+
+        h1 span {
+            font-family: 'Charlton', serif;
+            letter-spacing: 0.405em;
+            text-transform: uppercase;
+        }
+
+        h1 .on {
+            color: #8E4B35;
+        }
+
+        .subtitle {
+            font-family: 'Libre Baskerville', serif;
+            font-style: italic;
+            font-size: 1.3rem;
+            color: #8E4B35;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            line-height: 1.7;
+            font-weight: 300;
+            margin-bottom: 2rem;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            align-items: center;
+        }
+
+        .links a {
+            display: inline-block;
+            padding: 0.9rem 2.2rem;
+            border: 2px solid #526452;
+            border-radius: 40px;
+            color: #526452;
+            text-decoration: none;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        .links a:hover,
+        .links a:focus {
+            background: #526452;
+            color: #E6DCC8;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 2.5rem 1.5rem;
+            }
+
+            h1 {
+                flex-direction: column;
+                gap: 0.1rem;
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="barn-icon">
+            <img src="/barn-logo.webp" alt="79th on Main barn logo" width="312" height="312">
+        </div>
+        <h1>
+            <span>79TH</span>
+            <span class="on">ON</span>
+            <span>MAIN</span>
+        </h1>
+        <div class="subtitle">Looks like you wandered off the trail</div>
+        <p>That page doesn't exist. If you scanned a code around the barn, try one of the guides below or head back to the front porch.</p>
+        <nav class="links" aria-label="Site pages">
+            <a href="/house-guide">House Guide</a>
+            <a href="/regional-guide">Regional Guide</a>
+            <a href="/">Back to Homepage</a>
+        </nav>
+    </main>
+</body>
+</html>
