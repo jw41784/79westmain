@@ -99,7 +99,7 @@ Our goal is simple: provide the perfect balance of helpful hospitality and total
 
 **The Barn's Character:** This is an authentic 1920s barn conversion with original architectural details. You'll find charming quirks like original wood beams, restored barn windows, and gentle creaks that tell its 100-year story. We've modernized everything that matters while preserving the character you came here for.
 
-**Climate Control:** The barn stays naturally cool throughout the day thanks to mature shade trees surrounding the property. Window AC units in the loft and bedrooms provide additional cooling when needed. For heating, we've preserved the original antique radiators — they take a bit longer to warm up but provide wonderful, even heat that's perfect for cozy winter stays.
+**Climate Control:** The barn stays naturally cool throughout the day thanks to mature shade trees surrounding the property. Quiet ductless mini-splits in the bedrooms and upstairs living space provide both cooling and heating, each with its own remote. For main heat, we've preserved the original antique radiators, run by a Google Nest thermostat — they take a bit longer to warm up but provide wonderful, even heat that's perfect for cozy winter stays.
 
 **Original Floors:** The barn's original wood floors have been lovingly restored and tell a century of stories. You'll notice their authentic character — gentle slopes, historic wear patterns, and the occasional charming creak that reminds you you're staying somewhere truly special.
 

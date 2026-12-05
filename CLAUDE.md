@@ -21,8 +21,8 @@ been replaced by the full multi-page site below.
 - **house-guide.html** — Core in-stay guest guidebook: WiFi, door lock (Schlage Encode),
   arrival/parking/drive times, TV / Apple TV, appliances, climate (mini-splits for
   heating + cooling, radiators + hallway Google Nest thermostat for main heat), emergency contacts, check-out.
-  Includes host bio. This page is the source of truth for house facts; the Airbnb
-  listing text lags behind it (it still mentions window AC units).
+  Includes host bio. This page is the source of truth for house facts; keep
+  airbnb-listing-copy.md in step with it.
 - **regional-guide.html** — Finger Lakes area guide: wine trails, breweries, farmers
   markets, dining (village + Ithaca), waterfalls, Watkins Glen and Ithaca attractions.
   Largest page.
