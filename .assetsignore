@@ -6,3 +6,8 @@
 Charlton.otf
 BARN transparent.png
 node_modules/
+qr-cards.html
+qr-cards.pdf
+docs/
+.superpowers/
+.playwright-mcp/

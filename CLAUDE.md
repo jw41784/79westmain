@@ -30,6 +30,13 @@ been replaced by the full multi-page site below.
   structured data). Intentionally isolated — no links to the guidebook pages.
 - **google-banner.html** — Utility page that generates a Google Maps banner image
   (noindex; blocked in robots.txt).
+- **qr-cards.html / qr-cards.pdf** — Printable 4×4″ laminated QR cards placed around the
+  barn (Nest, mini-splits, TV, coffee, kitchen, fire pit, grill, front door, check-out, help,
+  WiFi join, welcome, explore). QR codes are baked-in SVG linking to `house-guide#<id>`
+  anchors — keep those ids (`nest`, `mini-splits`, `tv`, `coffee`, `appliances`, `fire-pit`,
+  `grill`, `door-lock`, `welcome`, `checkout`, `help`) stable or the printed cards break.
+  Card text is condensed from house-guide.html; when a house fact changes, update the
+  card and re-export the PDF. Not deployed (.assetsignore).
 - **404.html** — Branded not-found page, served by Cloudflare via
   `not_found_handling = "404-page"` in wrangler.toml (catches mistyped QR URLs).
 
@@ -87,6 +94,7 @@ tag from crawlers).
 ├── book.html               # Standalone booking / SEO page
 ├── google-banner.html      # Google Maps banner image generator
 ├── 404.html                # Branded not-found page (Cloudflare 404-page handling)
+├── qr-cards.html / .pdf    # Printable QR cards for around the barn (not deployed)
 ├── sw.js                   # Service worker (offline caching of the guides)
 ├── manifest.webmanifest    # PWA manifest (installable guest guide)
 ├── robots.txt / sitemap.xml# Crawl directives + canonical URL list
