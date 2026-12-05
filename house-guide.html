@@ -47,7 +47,7 @@
             min-height: 100vh;
         }
 
-        section[id] {
+        section[id], h3[id], #door-lock {
             scroll-margin-top: 100px;
         }
 
@@ -468,7 +468,7 @@
         }
 
         @media (max-width: 768px) {
-            section[id] {
+            section[id], h3[id], #door-lock {
                 scroll-margin-top: 150px;
             }
 
@@ -770,7 +770,7 @@
                     <p><strong>Check-out:</strong> 11:00 AM</p>
                 </div>
             </div>
-            <div class="highlight-box">
+            <div class="highlight-box" id="door-lock">
                 <p><strong>Door Code:</strong> Your unique door code is available in your Airbnb app under your trip details.</p>
                 <p style="margin-top: 1rem;"><strong>Using the Schlage Encode Lock:</strong></p>
                 <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
@@ -829,7 +829,7 @@
         <section class="section" id="kitchen">
             <h2>Kitchen & Appliances</h2>
             
-            <h3>Coffee Station</h3>
+            <h3 id="coffee">Coffee Station</h3>
             <p>Start your morning right with our fully stocked coffee bar:</p>
             <ul>
                 <li><strong>Moccamaster Drip Coffee:</strong> Add filter to basket, measure coffee (7g per cup), fill water reservoir to desired level, flip the power switch. Coffee brews in 4-6 minutes at the perfect 200°F</li>
@@ -837,7 +837,7 @@
                 <li><strong>French Press:</strong> Add coarse grounds (3 tbsp), pour hot water, steep 4 minutes, press slowly</li>
             </ul>
 
-            <h3>Major Appliances</h3>
+            <h3 id="appliances">Major Appliances</h3>
             <div class="info-grid">
                 <div class="info-card">
                     <h4>Refrigerator</h4>
@@ -883,7 +883,7 @@
         <section class="section" id="climate">
             <h2>Climate & Comfort</h2>
             
-            <h3>Heating &amp; Cooling: Mini-Splits</h3>
+            <h3 id="mini-splits">Heating &amp; Cooling: Mini-Splits</h3>
             <p>The barn has ductless mini-splits that both heat and cool, each with its own remote, so everyone can set their room just right — cool on a summer afternoon, warm on a crisp fall evening:</p>
             <ul>
                 <li><strong>Bedrooms:</strong> Mini-split head in each bedroom with its own remote control</li>
@@ -893,7 +893,7 @@
                 <li><strong>Important:</strong> Please turn off all mini-splits before checking out</li>
             </ul>
 
-            <h3>Heating: Radiators + Google Nest Thermostat</h3>
+            <h3 id="nest">Heating: Radiators + Google Nest Thermostat</h3>
             <p>In cooler months the barn's main heat comes from its original radiators, controlled by the Google Nest thermostat in the hallway. Radiators warm up slowly but deliver wonderful, even heat once they get going — so set it and give it an hour or so.</p>
             <ol>
                 <li><strong>Wake it up:</strong> Walk up to the thermostat and the mirrored display lights up on its own, showing the target temperature.</li>
@@ -915,7 +915,7 @@
         <section class="section" id="entertainment">
             <h2>Entertainment Systems</h2>
             
-            <h3>Smart TV</h3>
+            <h3 id="tv">Smart TV</h3>
             <ul>
                 <li><strong>Power & Control:</strong> Use the silver Apple TV remote for everything - it turns on both the TV and Apple TV automatically</li>
                 <li><strong>Streaming:</strong> HBO Max and Paramount Plus are included, plus local channels through the Spectrum app. Feel free to log into your own streaming services or cast from your device</li>
@@ -926,12 +926,12 @@
         <section class="section" id="outdoor">
             <h2>Outdoor Spaces</h2>
             
-            <h3>Propane Fire Pit</h3>
+            <h3 id="fire-pit">Propane Fire Pit</h3>
             <div class="highlight-box">
                 <p>Enjoy cozy evenings around our propane fire pit! Simply turn the gas knob to ignite (lighter may be needed for first ignition). Adjust flame height with the control knob. Please turn off completely before heading inside for the night.</p>
             </div>
 
-            <h3>Grill</h3>
+            <h3 id="grill">Grill</h3>
             <ul>
                 <li>Use long-necked lighter from basket on kitchen table to ignite</li>
                 <li>Propane tanks are kept fully turned off when not in use</li>
