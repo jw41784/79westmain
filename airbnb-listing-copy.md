@@ -43,7 +43,7 @@ Walk to Gimme! Coffee and Garrett's Brewing in charming Trumansburg village (5 m
 
 ### Thoughtful Amenities
 
-Beyond the basics, we've considered what makes extended stays comfortable: quality linens, fully stocked kitchen essentials, propane fire pit for evening unwinding, smart TV with Netflix included, and outdoor grill for weekend cookouts. Washer and dryer on-site. Your friendly hosts Jason & Kristen (Penn State grads now calling the Finger Lakes home) are responsive but never intrusive.
+Beyond the basics, we've considered what makes extended stays comfortable: quality linens, fully stocked kitchen essentials, propane fire pit for evening unwinding, Samsung Frame smart TV with Apple TV (HBO Max and Paramount+ included), and outdoor grill for weekend cookouts. Washer and dryer on-site. Your friendly hosts Jason & Kristen (Penn State grads now calling the Finger Lakes home) are responsive but never intrusive.
 
 ### The Bottom Line
 
