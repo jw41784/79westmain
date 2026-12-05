@@ -20,7 +20,7 @@ been replaced by the full multi-page site below.
 - **index.html** — Marketing landing page (brand hero, copy, links into the guides).
 - **house-guide.html** — Core in-stay guest guidebook: WiFi, door lock (Schlage Encode),
   arrival/parking/drive times, TV / Apple TV, appliances, climate (mini-splits for
-  cooling, radiators + hallway thermostat for heat), emergency contacts, check-out.
+  heating + cooling, radiators + hallway Google Nest thermostat for main heat), emergency contacts, check-out.
   Includes host bio. This page is the source of truth for house facts; the Airbnb
   listing text lags behind it (it still mentions window AC units).
 - **regional-guide.html** — Finger Lakes area guide: wine trails, breweries, farmers
